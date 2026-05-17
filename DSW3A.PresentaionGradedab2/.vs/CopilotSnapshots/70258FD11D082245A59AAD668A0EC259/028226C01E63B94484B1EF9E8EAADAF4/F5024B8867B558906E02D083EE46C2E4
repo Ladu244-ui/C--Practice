@@ -1,0 +1,51 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Security.Cryptography;
+using System.Text;
+using System.Threading.Tasks;
+using BusinessLogic;
+
+namespace DSW03A1.Presentation
+{
+    internal class PresentationLayer
+    {
+        static void Main(string[] args)
+        {
+            bool running = true;
+
+            while (running)
+            {
+                if (!Sessions.IsloggedIn)
+                {
+                    
+                    Console.WriteLine("=============Login =============");
+                    Console.WriteLine("Email: ");
+                    string email = Console.ReadLine();
+                    Console.WriteLine("Password: ");
+                    string password = Console.ReadLine();
+
+                    string msg = BusinessLogicLayer.Authenticate(email, password);
+
+                    if(msg == "Login successful")
+                    {
+                        Console.WriteLine(msg);
+                        Sessions.Login();
+                      
+                    }
+                    else
+                    {
+                        Console.WriteLine(msg);
+                    }
+                    
+                }
+
+             
+
+
+
+
+            }
+        }
+    }
+}

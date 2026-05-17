@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mmnls\\source\\repos\\DSW3A.PresentaionGradedab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA69BE9-2E28-D20B-257E-387F74DF5E6F}|DSW3.DataAccess\\DSW3.DataAccess.csproj|c:\\users\\mmnls\\source\\repos\\dsw3a.presentaiongradedab2\\dsw3.dataaccess\\dataaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA69BE9-2E28-D20B-257E-387F74DF5E6F}|DSW3.DataAccess\\DSW3.DataAccess.csproj|solutionrelative:dsw3.dataaccess\\dataaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E88A4BA-B357-CDC5-AF2E-1A9DB8331D64}|DSW3.BusinessLogic\\DSW3.BusinessLogic.csproj|c:\\users\\mmnls\\source\\repos\\dsw3a.presentaiongradedab2\\dsw3.businesslogic\\businesslogiclayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E88A4BA-B357-CDC5-AF2E-1A9DB8331D64}|DSW3.BusinessLogic\\DSW3.BusinessLogic.csproj|solutionrelative:dsw3.businesslogic\\businesslogiclayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D042B255-F5D6-0E47-7C82-C4B7F5718C89}|DSW3A.PresentaionGradedab2\\DSW3A.PresentaionGradedab2.csproj|c:\\users\\mmnls\\source\\repos\\dsw3a.presentaiongradedab2\\dsw3a.presentaiongradedab2\\presentationlayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D042B255-F5D6-0E47-7C82-C4B7F5718C89}|DSW3A.PresentaionGradedab2\\DSW3A.PresentaionGradedab2.csproj|solutionrelative:dsw3a.presentaiongradedab2\\presentationlayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D042B255-F5D6-0E47-7C82-C4B7F5718C89}|DSW3A.PresentaionGradedab2\\DSW3A.PresentaionGradedab2.csproj|c:\\users\\mmnls\\source\\repos\\dsw3a.presentaiongradedab2\\dsw3a.presentaiongradedab2\\users.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D042B255-F5D6-0E47-7C82-C4B7F5718C89}|DSW3A.PresentaionGradedab2\\DSW3A.PresentaionGradedab2.csproj|solutionrelative:dsw3a.presentaiongradedab2\\users.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BusinessLogicLayer.cs",
+              "DocumentMoniker": "C:\\Users\\mmnls\\source\\repos\\DSW3A.PresentaionGradedab2\\DSW3.BusinessLogic\\BusinessLogicLayer.cs",
+              "RelativeDocumentMoniker": "DSW3.BusinessLogic\\BusinessLogicLayer.cs",
+              "ToolTip": "C:\\Users\\mmnls\\source\\repos\\DSW3A.PresentaionGradedab2\\DSW3.BusinessLogic\\BusinessLogicLayer.cs",
+              "RelativeToolTip": "DSW3.BusinessLogic\\BusinessLogicLayer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAE0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T09:18:52.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PresentationLayer.cs",
+              "DocumentMoniker": "C:\\Users\\mmnls\\source\\repos\\DSW3A.PresentaionGradedab2\\DSW3A.PresentaionGradedab2\\PresentationLayer.cs",
+              "RelativeDocumentMoniker": "DSW3A.PresentaionGradedab2\\PresentationLayer.cs",
+              "ToolTip": "C:\\Users\\mmnls\\source\\repos\\DSW3A.PresentaionGradedab2\\DSW3A.PresentaionGradedab2\\PresentationLayer.cs",
+              "RelativeToolTip": "DSW3A.PresentaionGradedab2\\PresentationLayer.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAQwIIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T09:17:32.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataAccessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\mmnls\\source\\repos\\DSW3A.PresentaionGradedab2\\DSW3.DataAccess\\DataAccessLayer.cs",
+              "RelativeDocumentMoniker": "DSW3.DataAccess\\DataAccessLayer.cs",
+              "ToolTip": "C:\\Users\\mmnls\\source\\repos\\DSW3A.PresentaionGradedab2\\DSW3.DataAccess\\DataAccessLayer.cs",
+              "RelativeToolTip": "DSW3.DataAccess\\DataAccessLayer.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAqwBcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T09:20:02.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "users.txt",
+              "DocumentMoniker": "C:\\Users\\mmnls\\source\\repos\\DSW3A.PresentaionGradedab2\\DSW3A.PresentaionGradedab2\\users.txt",
+              "RelativeDocumentMoniker": "DSW3A.PresentaionGradedab2\\users.txt",
+              "ToolTip": "C:\\Users\\mmnls\\source\\repos\\DSW3A.PresentaionGradedab2\\DSW3A.PresentaionGradedab2\\users.txt",
+              "RelativeToolTip": "DSW3A.PresentaionGradedab2\\users.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-12T12:38:36.442Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

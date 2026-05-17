@@ -1,0 +1,20 @@
+ContactId,Name,Phone,Email,Category
+C001,John Smith,0821234567,john@email.com,Work
+C002,Mary Dlamini,0739876543,mary@email.com,Personal
+C003,Ahmed Patel,0611112222,ahmed@business.co.za,Work
+C004,Lerato Nkosi,0843334444,lerato@email.com,Family
+C005,Nomsa Khumalo,,nomsa@email.com,Personal
+C006,Sipho Zulu,0725556666,sipho@email.com,Personal
+C007,Ayesha Khan,0601234567,ayesha@email.com,Friend
+C008,Naledi Mokoena,0832221111,naledi@email.com,Work
+C009,,0812223333,blankname@email.com,Family
+C010,Thabo Ndlovu,0718889999,thabo@email.com,Family
+C011,Peter Molefe,0794445555,,Work
+C012,David Naidoo,0789990000,david@email.com,Work
+C014,Linda Pillay,0733332222,linda@email.com,Personal
+C015,Grace Moeti,0827776666,grace@email.com,Family
+C017,Farah Osman,0619998888,farah@email.com,Personal
+CABC,Invalid Id,0820001111,invalidid@email.com,Work
+C018,Michael Brown,0730004444,michael@email.com,Work
+C019,,0849991111,spacename@email.com,Family
+C020,Palesa Dube,0721239876,palesa@email.com,Personal

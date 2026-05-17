@@ -1,0 +1,11 @@
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.BusinessLogic\bin\Debug\ContactBook.BusinessLogic.dll.config
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.BusinessLogic\bin\Debug\ContactBook.BusinessLogic.dll
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.BusinessLogic\bin\Debug\ContactBook.BusinessLogic.pdb
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.BusinessLogic\bin\Debug\ContactBook.DataAccess.dll
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.BusinessLogic\bin\Debug\ContactBook.DataAccess.pdb
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.BusinessLogic\bin\Debug\ContactBook.DataAccess.dll.config
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.BusinessLogic\obj\Debug\ContactBook.BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.BusinessLogic\obj\Debug\ContactBook.BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.BusinessLogic\obj\Debug\ContactB.35239F35.Up2Date
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.BusinessLogic\obj\Debug\ContactBook.BusinessLogic.dll
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.BusinessLogic\obj\Debug\ContactBook.BusinessLogic.pdb

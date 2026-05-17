@@ -1,0 +1,16 @@
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\obj\Debug\ContactBook.Presentation.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\obj\Debug\ContactBook.Presentation.Properties.Resources.resources
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\obj\Debug\ContactBook.Presentation.csproj.GenerateResource.cache
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\obj\Debug\ContactBook.Presentation.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\bin\Debug\ContactBook.Presentation.exe.config
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\bin\Debug\ContactBook.Presentation.exe
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\bin\Debug\ContactBook.Presentation.pdb
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\bin\Debug\ContactBook.BusinessLogic.dll
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\bin\Debug\ContactBook.DataAccess.dll
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\bin\Debug\ContactBook.BusinessLogic.pdb
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\bin\Debug\ContactBook.BusinessLogic.dll.config
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\bin\Debug\ContactBook.DataAccess.pdb
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\bin\Debug\ContactBook.DataAccess.dll.config
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\obj\Debug\ContactB.2E5B3130.Up2Date
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\obj\Debug\ContactBook.Presentation.exe
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.Presentation\obj\Debug\ContactBook.Presentation.pdb

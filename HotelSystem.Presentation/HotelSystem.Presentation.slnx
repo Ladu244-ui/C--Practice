@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="HotelSystem.BusinessLogic/HotelSystem.BusinessLogic.csproj" />
+  <Project Path="HotelSystem.DataAccess/HotelSystem.DataAccess.csproj" />
+  <Project Path="HotelSystem.Presentation/HotelSystem.Presentation.csproj" />
+</Solution>

@@ -1,0 +1,14 @@
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\bin\Debug\DSW7.Presentation.exe.config
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\bin\Debug\DSW7.Presentation.exe
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\bin\Debug\DSW7.Presentation.pdb
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\bin\Debug\DSW7.BusinessLogic.exe
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\bin\Debug\DSW7.DataAccess.exe
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\bin\Debug\DSW7.BusinessLogic.pdb
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\bin\Debug\DSW7.BusinessLogic.exe.config
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\bin\Debug\DSW7.DataAccess.pdb
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\bin\Debug\DSW7.DataAccess.exe.config
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\obj\Debug\DSW7.Presentation.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\obj\Debug\DSW7.Presentation.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\obj\Debug\DSW7.Pre.4C2770EB.Up2Date
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\obj\Debug\DSW7.Presentation.exe
+C:\Users\mmnls\source\repos\DSW7.Presentation\DSW7.Presentation\obj\Debug\DSW7.Presentation.pdb

@@ -1,0 +1,20 @@
+caseId,studentEmail,issueType,status
+C002,student1@uj.ac.za,Mental Health,Closed
+C003,student2@uj.ac.za,Financial,Open
+C004,student3@uj.ac.za,Accommodation,In Progress
+C005,student4@uj.ac.za,Academic,Open
+C006,student2@uj.ac.za,Mental Health,Closed
+C007,student3@uj.ac.za,Financial,Open
+C008,student1@uj.ac.za,Accommodation,Closed
+C009,student4@uj.ac.za,Academic,In Progress
+C010,student2@uj.ac.za,Mental Health,Open
+C014,student5@uj.ac.za,Accommodation,Open
+C020,student2@uj.ac.za,Financial,Closed
+C021,student3@uj.ac.za,Wellness,Open
+C022,student4@uj.ac.za,Academic,Closed
+C023,student1@uj.ac.za,Financial,Open
+C024,student2@uj.ac.za,Accommodation,Closed
+C025,student3@uj.ac.za,Mental Health,Open
+C028,student2@uj.ac.za,Financial,Open
+C030,student3@uj.ac.za,Accommodation,Closed
+C031,student1@uj.ac.za,Coding,Closed

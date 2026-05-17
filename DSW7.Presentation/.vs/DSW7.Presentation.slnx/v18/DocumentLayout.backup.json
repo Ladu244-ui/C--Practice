@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mmnls\\source\\repos\\DSW7.Presentation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B80C6ECB-2FAF-4764-8772-02878831C71F}|DSW7.BusinessLogic\\DSW7.BusinessLogic.csproj|c:\\users\\mmnls\\source\\repos\\dsw7.presentation\\dsw7.businesslogic\\businesslogiclayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B80C6ECB-2FAF-4764-8772-02878831C71F}|DSW7.BusinessLogic\\DSW7.BusinessLogic.csproj|solutionrelative:dsw7.businesslogic\\businesslogiclayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2DD00F1-2696-48D7-BCE7-B0BB5B40B26C}|DSW7.DataAccess\\DSW7.DataAccess.csproj|c:\\users\\mmnls\\source\\repos\\dsw7.presentation\\dsw7.dataaccess\\datalayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2DD00F1-2696-48D7-BCE7-B0BB5B40B26C}|DSW7.DataAccess\\DSW7.DataAccess.csproj|solutionrelative:dsw7.dataaccess\\datalayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{316241FA-A808-4E33-9919-F1656A4557FA}|DSW7.Presentation\\DSW7.Presentation.csproj|c:\\users\\mmnls\\source\\repos\\dsw7.presentation\\dsw7.presentation\\presentationlayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{316241FA-A808-4E33-9919-F1656A4557FA}|DSW7.Presentation\\DSW7.Presentation.csproj|solutionrelative:dsw7.presentation\\presentationlayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataLayer.cs",
+              "DocumentMoniker": "C:\\Users\\mmnls\\source\\repos\\DSW7.Presentation\\DSW7.DataAccess\\DataLayer.cs",
+              "RelativeDocumentMoniker": "DSW7.DataAccess\\DataLayer.cs",
+              "ToolTip": "C:\\Users\\mmnls\\source\\repos\\DSW7.Presentation\\DSW7.DataAccess\\DataLayer.cs",
+              "RelativeToolTip": "DSW7.DataAccess\\DataLayer.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwBUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T00:24:01.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BusinessLogicLayer.cs",
+              "DocumentMoniker": "C:\\Users\\mmnls\\source\\repos\\DSW7.Presentation\\DSW7.BusinessLogic\\BusinessLogicLayer.cs",
+              "RelativeDocumentMoniker": "DSW7.BusinessLogic\\BusinessLogicLayer.cs",
+              "ToolTip": "C:\\Users\\mmnls\\source\\repos\\DSW7.Presentation\\DSW7.BusinessLogic\\BusinessLogicLayer.cs",
+              "RelativeToolTip": "DSW7.BusinessLogic\\BusinessLogicLayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T00:23:23.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PresentationLayer.cs",
+              "DocumentMoniker": "C:\\Users\\mmnls\\source\\repos\\DSW7.Presentation\\DSW7.Presentation\\PresentationLayer.cs",
+              "RelativeDocumentMoniker": "DSW7.Presentation\\PresentationLayer.cs",
+              "ToolTip": "C:\\Users\\mmnls\\source\\repos\\DSW7.Presentation\\DSW7.Presentation\\PresentationLayer.cs",
+              "RelativeToolTip": "DSW7.Presentation\\PresentationLayer.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAUwKwAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T00:22:39.619Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+﻿using DataAccess;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Security.Cryptography;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace BusinessLogic
+{
+    public static class User
+    {
+        public static string Email { get; set; }
+        public static string Password { get; set; }
+        public static string Name { get; set; }
+
+        public static string Role { get; set; }
+    }
+
+    public static class  Sessions
+    {
+        public static bool IsloggedIn { get; set; }
+
+        public static void Login()
+        {
+            IsloggedIn = true;
+        }
+
+        public static void Logout()
+        {
+            
+            User.Email = null;
+            User.Password = null;
+            User.Name = null;
+            User.Role = null;
+
+            IsloggedIn = false;
+        }
+    }
+
+    public class BusinessLogicLayer
+    {
+      
+        public static string Authenticate(string email, string password)
+        {
+            email = email?.Trim();
+            password = password?.Trim();
+
+            Console.WriteLine($"[DEBUG] Attempting to authenticate: {email}");
+
+            List<string> Users = DataAccessLayer.LoadUsers();
+
+            Console.WriteLine($"[DEBUG] Checking against {Users.Count} users");
+
+            foreach(string user in Users)
+            {
+                string[] parts = user.Split(',');
+
+                Console.WriteLine($"[DEBUG] Comparing with user: {parts[0].Trim()}");
+
+                if (parts[0].Trim() == email)
+                {
+                    Console.WriteLine($"[DEBUG] Email match found! Checking password...");
+                    if (parts[1].Trim() == password)
+                    {
+                        User.Email = parts[0].Trim();
+                        User.Password = parts[1].Trim();
+                        User.Name = parts[2].Trim();
+                        User.Role = parts[3].Trim();
+                        Console.WriteLine($"[DEBUG] Login successful for {email}");
+                        return "Login successful";
+
+                    }
+                    else
+                    {
+                        Console.WriteLine($"[DEBUG] Password mismatch");
+                        return "Incorrect password";
+                    }
+                }
+            }
+            Console.WriteLine($"[DEBUG] No matching email found");
+            return "Email not found";
+        }
+    }
+
+
+}

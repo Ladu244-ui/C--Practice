@@ -1,0 +1,11 @@
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.BusinessLogic\bin\Debug\DSW.BusinessLogic.exe.config
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.BusinessLogic\bin\Debug\DSW.BusinessLogic.exe
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.BusinessLogic\bin\Debug\DSW.BusinessLogic.pdb
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.BusinessLogic\bin\Debug\DSW.DataLayer.exe
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.BusinessLogic\bin\Debug\DSW.DataLayer.pdb
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.BusinessLogic\bin\Debug\DSW.DataLayer.exe.config
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.BusinessLogic\obj\Debug\DSW.BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.BusinessLogic\obj\Debug\DSW.BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.BusinessLogic\obj\Debug\DSW.Busi.36111EAE.Up2Date
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.BusinessLogic\obj\Debug\DSW.BusinessLogic.exe
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.BusinessLogic\obj\Debug\DSW.BusinessLogic.pdb

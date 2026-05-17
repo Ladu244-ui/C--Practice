@@ -1,0 +1,4 @@
+Username,Name,Surname,Password
+student1@uj.ac.za,John,Doe,1234
+student2@uj.ac.za,Lerato,Mokoena,abcd
+student3@uj.ac.za,Thabo,Ndlovu,pass123

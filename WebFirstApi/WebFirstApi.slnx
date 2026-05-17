@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="WebFirstApi.BusinessLogic/WebFirstApi.BusinessLogic.csproj" Id="8b764ac4-bde7-41b8-aedd-b60d626293e9" />
+  <Project Path="WebFirstApi.Data/WebFirstApi.Data.csproj" Id="20603e83-837e-458d-852a-ae05395b79f5" />
+  <Project Path="WebFirstApi.DataLayer/WebFirstApi.DataLayer.csproj" Id="799af8da-6dce-49f4-8476-b874f5b9decc" />
+  <Project Path="WebFirstApi.Presentation/WebFirstApi.Presentation.csproj" Id="32538155-f7e8-4dad-9475-719e73585267" />
+</Solution>

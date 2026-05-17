@@ -1,0 +1,11 @@
+C:\Users\mmnls\source\repos\DSW.WindowTutorial\DSW.BusinessLogic\bin\Debug\DSW.BusinessLogic.dll.config
+C:\Users\mmnls\source\repos\DSW.WindowTutorial\DSW.BusinessLogic\bin\Debug\DSW.BusinessLogic.dll
+C:\Users\mmnls\source\repos\DSW.WindowTutorial\DSW.BusinessLogic\bin\Debug\DSW.BusinessLogic.pdb
+C:\Users\mmnls\source\repos\DSW.WindowTutorial\DSW.BusinessLogic\bin\Debug\DSW.DataAccess.dll
+C:\Users\mmnls\source\repos\DSW.WindowTutorial\DSW.BusinessLogic\bin\Debug\DSW.DataAccess.pdb
+C:\Users\mmnls\source\repos\DSW.WindowTutorial\DSW.BusinessLogic\bin\Debug\DSW.DataAccess.dll.config
+C:\Users\mmnls\source\repos\DSW.WindowTutorial\DSW.BusinessLogic\obj\Debug\DSW.BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\DSW.WindowTutorial\DSW.BusinessLogic\obj\Debug\DSW.BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\DSW.WindowTutorial\DSW.BusinessLogic\obj\Debug\DSW.Busi.36111EAE.Up2Date
+C:\Users\mmnls\source\repos\DSW.WindowTutorial\DSW.BusinessLogic\obj\Debug\DSW.BusinessLogic.dll
+C:\Users\mmnls\source\repos\DSW.WindowTutorial\DSW.BusinessLogic\obj\Debug\DSW.BusinessLogic.pdb

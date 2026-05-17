@@ -1,0 +1,4 @@
+Email,Password,Name,Role
+student1@uj.ac.za,123,Student One,Student
+student2@uj.ac.za,abc123,Student Two,Student
+admin@uj.ac.za,admin123,Admin User,Admin

@@ -1,0 +1,7 @@
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.DataAccess\bin\Debug\ContactBook.DataAccess.dll.config
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.DataAccess\bin\Debug\ContactBook.DataAccess.dll
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.DataAccess\bin\Debug\ContactBook.DataAccess.pdb
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.DataAccess\obj\Debug\ContactBook.DataAccess.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.DataAccess\obj\Debug\ContactBook.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.DataAccess\obj\Debug\ContactBook.DataAccess.dll
+C:\Users\mmnls\source\repos\PersonalContactBook\ContactBook.DataAccess\obj\Debug\ContactBook.DataAccess.pdb

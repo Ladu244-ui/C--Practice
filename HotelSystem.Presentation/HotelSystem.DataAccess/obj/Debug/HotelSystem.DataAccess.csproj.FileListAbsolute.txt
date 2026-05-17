@@ -1,0 +1,7 @@
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.DataAccess\bin\Debug\HotelSystem.DataAccess.exe.config
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.DataAccess\bin\Debug\HotelSystem.DataAccess.exe
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.DataAccess\bin\Debug\HotelSystem.DataAccess.pdb
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.DataAccess\obj\Debug\HotelSystem.DataAccess.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.DataAccess\obj\Debug\HotelSystem.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.DataAccess\obj\Debug\HotelSystem.DataAccess.exe
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.DataAccess\obj\Debug\HotelSystem.DataAccess.pdb

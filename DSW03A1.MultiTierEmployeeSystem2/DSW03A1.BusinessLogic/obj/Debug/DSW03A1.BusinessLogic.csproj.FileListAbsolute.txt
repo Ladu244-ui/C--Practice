@@ -1,0 +1,11 @@
+C:\Users\mmnls\source\repos\DSW03A1.MultiTierEmployeeSystem2\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.BusinessLogic.exe.config
+C:\Users\mmnls\source\repos\DSW03A1.MultiTierEmployeeSystem2\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.BusinessLogic.exe
+C:\Users\mmnls\source\repos\DSW03A1.MultiTierEmployeeSystem2\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.BusinessLogic.pdb
+C:\Users\mmnls\source\repos\DSW03A1.MultiTierEmployeeSystem2\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.DataAccess.exe
+C:\Users\mmnls\source\repos\DSW03A1.MultiTierEmployeeSystem2\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.DataAccess.pdb
+C:\Users\mmnls\source\repos\DSW03A1.MultiTierEmployeeSystem2\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.DataAccess.exe.config
+C:\Users\mmnls\source\repos\DSW03A1.MultiTierEmployeeSystem2\DSW03A1.BusinessLogic\obj\Debug\DSW03A1.BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\DSW03A1.MultiTierEmployeeSystem2\DSW03A1.BusinessLogic\obj\Debug\DSW03A1.BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\DSW03A1.MultiTierEmployeeSystem2\DSW03A1.BusinessLogic\obj\Debug\DSW03A1..BCCDC20F.Up2Date
+C:\Users\mmnls\source\repos\DSW03A1.MultiTierEmployeeSystem2\DSW03A1.BusinessLogic\obj\Debug\DSW03A1.BusinessLogic.exe
+C:\Users\mmnls\source\repos\DSW03A1.MultiTierEmployeeSystem2\DSW03A1.BusinessLogic\obj\Debug\DSW03A1.BusinessLogic.pdb

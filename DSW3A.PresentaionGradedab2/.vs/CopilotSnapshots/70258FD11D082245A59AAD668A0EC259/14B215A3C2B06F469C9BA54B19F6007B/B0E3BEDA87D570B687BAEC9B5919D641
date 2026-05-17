@@ -1,0 +1,91 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Security.Cryptography;
+using System.Text;
+using System.Threading.Tasks;
+using BusinessLogic;
+
+namespace DSW03A1.Presentation
+{
+    internal class PresentationLayer
+    {
+        static void Main(string[] args)
+        {
+            bool running = true;
+
+            while (running)
+            {
+                if (!Sessions.IsloggedIn)
+                {
+                    Console.Clear();
+                    Console.WriteLine("=============Login =============");
+                    Console.Write("Email: ");
+                    string email = Console.ReadLine();
+                    Console.Write("Password: ");
+                    string password = Console.ReadLine();
+
+                    string msg = BusinessLogicLayer.Authenticate(email, password);
+
+                    if(msg == "Login successful")
+                    {
+                        Console.Clear();
+                        Sessions.Login();
+                        Console.WriteLine(msg);
+                        Console.WriteLine($"Welcome, {BusinessLogic.User.Name}!");
+                        Console.WriteLine($"Role: {BusinessLogic.User.Role}");
+                        Console.WriteLine("\nPress any key to continue...");
+                        Console.ReadKey();
+                    }
+                    else
+                    {
+                        Console.WriteLine(msg);
+                        Console.WriteLine("\nPress any key to try again...");
+                        Console.ReadKey();
+                    }
+                }
+                else
+                {
+                    Console.Clear();
+                    Console.WriteLine("=============Main Menu =============");
+                    Console.WriteLine($"Logged in as: {BusinessLogic.User.Name} ({BusinessLogic.User.Role})");
+                    Console.WriteLine("\n1. View Cases");
+                    Console.WriteLine("2. Create Case");
+                    Console.WriteLine("3. Logout");
+                    Console.WriteLine("4. Exit");
+                    Console.Write("\nSelect an option: ");
+
+                    string choice = Console.ReadLine();
+
+                    switch(choice)
+                    {
+                        case "1":
+                            Console.WriteLine("\nView Cases feature - Coming soon!");
+                            Console.WriteLine("Press any key to continue...");
+                            Console.ReadKey();
+                            break;
+                        case "2":
+                            Console.WriteLine("\nCreate Case feature - Coming soon!");
+                            Console.WriteLine("Press any key to continue...");
+                            Console.ReadKey();
+                            break;
+                        case "3":
+                            Sessions.Logout();
+                            Console.WriteLine("\nLogged out successfully!");
+                            Console.WriteLine("Press any key to continue...");
+                            Console.ReadKey();
+                            break;
+                        case "4":
+                            running = false;
+                            Console.WriteLine("\nGoodbye!");
+                            break;
+                        default:
+                            Console.WriteLine("\nInvalid option. Press any key to try again...");
+                            Console.ReadKey();
+                            break;
+                    }
+                }
+            }
+        }
+    }
+}

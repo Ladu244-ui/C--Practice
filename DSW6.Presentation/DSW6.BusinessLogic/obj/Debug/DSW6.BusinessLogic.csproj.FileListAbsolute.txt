@@ -1,0 +1,11 @@
+C:\Users\mmnls\source\repos\DSW6.Presentation\DSW6.BusinessLogic\bin\Debug\DSW6.BusinessLogic.exe.config
+C:\Users\mmnls\source\repos\DSW6.Presentation\DSW6.BusinessLogic\bin\Debug\DSW6.BusinessLogic.exe
+C:\Users\mmnls\source\repos\DSW6.Presentation\DSW6.BusinessLogic\bin\Debug\DSW6.BusinessLogic.pdb
+C:\Users\mmnls\source\repos\DSW6.Presentation\DSW6.BusinessLogic\bin\Debug\DSW6.DataAccess.exe
+C:\Users\mmnls\source\repos\DSW6.Presentation\DSW6.BusinessLogic\bin\Debug\DSW6.DataAccess.pdb
+C:\Users\mmnls\source\repos\DSW6.Presentation\DSW6.BusinessLogic\bin\Debug\DSW6.DataAccess.exe.config
+C:\Users\mmnls\source\repos\DSW6.Presentation\DSW6.BusinessLogic\obj\Debug\DSW6.BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\DSW6.Presentation\DSW6.BusinessLogic\obj\Debug\DSW6.BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\DSW6.Presentation\DSW6.BusinessLogic\obj\Debug\DSW6.Bus.1506D36E.Up2Date
+C:\Users\mmnls\source\repos\DSW6.Presentation\DSW6.BusinessLogic\obj\Debug\DSW6.BusinessLogic.exe
+C:\Users\mmnls\source\repos\DSW6.Presentation\DSW6.BusinessLogic\obj\Debug\DSW6.BusinessLogic.pdb

@@ -1,0 +1,23 @@
+﻿namespace BankAppPractice
+{
+    public partial class Form1 : Form
+    {
+
+        List<BankAccount> Accounts = new List<BankAccount>();
+        public Form1()
+        {
+            InitializeComponent();
+
+            
+        }
+
+        private void CreateAccountBtn_Click(object sender, EventArgs e)
+        {
+            BankAccount bankAccount = new BankAccount(Ownertxt.Text);
+           
+            Accounts.Add(bankAccount);
+            dataGridView.DataSource = Accounts;
+
+        }
+    }
+}

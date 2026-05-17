@@ -1,0 +1,7 @@
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.DataLayer\bin\Debug\DSW.DataLayer.exe.config
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.DataLayer\bin\Debug\DSW.DataLayer.exe
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.DataLayer\bin\Debug\DSW.DataLayer.pdb
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.DataLayer\obj\Debug\DSW.DataLayer.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.DataLayer\obj\Debug\DSW.DataLayer.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.DataLayer\obj\Debug\DSW.DataLayer.exe
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.DataLayer\obj\Debug\DSW.DataLayer.pdb

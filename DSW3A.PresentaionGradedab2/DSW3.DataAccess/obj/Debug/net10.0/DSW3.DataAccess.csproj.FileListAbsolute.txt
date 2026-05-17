@@ -1,0 +1,14 @@
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\obj\Debug\net10.0\DSW3.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\obj\Debug\net10.0\DSW3.DataAccess.AssemblyInfoInputs.cache
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\obj\Debug\net10.0\DSW3.DataAccess.AssemblyInfo.cs
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\obj\Debug\net10.0\DSW3.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\bin\Debug\net10.0\DSW3.DataAccess.exe
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\bin\Debug\net10.0\DSW3.DataAccess.deps.json
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\bin\Debug\net10.0\DSW3.DataAccess.runtimeconfig.json
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\bin\Debug\net10.0\DSW3.DataAccess.dll
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\bin\Debug\net10.0\DSW3.DataAccess.pdb
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\obj\Debug\net10.0\DSW3.DataAccess.dll
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\obj\Debug\net10.0\refint\DSW3.DataAccess.dll
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\obj\Debug\net10.0\DSW3.DataAccess.pdb
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\obj\Debug\net10.0\DSW3.DataAccess.genruntimeconfig.cache
+C:\Users\mmnls\source\repos\DSW3A.PresentaionGradedab2\DSW3.DataAccess\obj\Debug\net10.0\ref\DSW3.DataAccess.dll

@@ -1,0 +1,202 @@
+﻿using System;
+using System.Collections.Generic;
+using ContactBook.BusinessLogic;
+using ContactBook.DataAccess;
+
+namespace ContactBook.Presentation
+{
+    internal class Program
+    {
+        private static ContactService contactService = new ContactService();
+
+        static void Main(string[] args)
+        {
+            Console.WriteLine("==============================================");
+            Console.WriteLine("    PERSONAL CONTACT BOOK MANAGEMENT SYSTEM");
+            Console.WriteLine("==============================================");
+            Console.WriteLine();
+
+            bool exit = false;
+            while (!exit)
+            {
+                DisplayMainMenu();
+                string choice = Console.ReadLine();
+
+                switch (choice)
+                {
+                    case "1":
+                        ViewAllContacts();
+                        break;
+                    case "2":
+                        AddNewContact();
+                        break;
+                    case "3":
+                        SearchContactsByName();
+                        break;
+                    case "4":
+                        DeleteContact();
+                        break;
+                    case "5":
+                        exit = true;
+                        Console.WriteLine("\nThank you for using Personal Contact Book. Goodbye!");
+                        break;
+                    default:
+                        Console.WriteLine("\nInvalid option. Please try again.");
+                        break;
+                }
+
+                if (!exit)
+                {
+                    Console.WriteLine("\nPress any key to continue...");
+                    Console.ReadKey();
+                    Console.Clear();
+                }
+            }
+        }
+
+        static void DisplayMainMenu()
+        {
+            Console.WriteLine("\n=== MAIN MENU ===");
+            Console.WriteLine("1. View all contacts");
+            Console.WriteLine("2. Add a new contact");
+            Console.WriteLine("3. Search contacts by name");
+            Console.WriteLine("4. Delete a contact");
+            Console.WriteLine("5. Exit");
+            Console.Write("\nEnter your choice: ");
+        }
+
+        static void ViewAllContacts()
+        {
+            Console.WriteLine("\n=== ALL CONTACTS ===");
+            try
+            {
+                List<Contact> contacts = contactService.GetAllContacts();
+
+                if (contacts.Count == 0)
+                {
+                    Console.WriteLine("No contacts found.");
+                    return;
+                }
+
+                Console.WriteLine();
+                Console.WriteLine($"{"Contact ID",-10} {"Name",-25} {"Phone",-15} {"Email",-30} {"Category",-15}");
+                Console.WriteLine(new string('-', 100));
+
+                foreach (Contact contact in contacts)
+                {
+                    Console.WriteLine(contact.ToString());
+                }
+
+                Console.WriteLine(new string('-', 100));
+                Console.WriteLine($"Total contacts: {contacts.Count}");
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error: {ex.Message}");
+            }
+        }
+
+        static void AddNewContact()
+        {
+            Console.WriteLine("\n=== ADD NEW CONTACT ===");
+
+            try
+            {
+                Console.Write("Enter name: ");
+                string name = Console.ReadLine();
+
+                Console.Write("Enter phone (10 digits): ");
+                string phone = Console.ReadLine();
+
+                Console.Write("Enter email: ");
+                string email = Console.ReadLine();
+
+                Console.Write("Enter category (Work/Personal/Family): ");
+                string category = Console.ReadLine();
+
+                string result = contactService.AddContact(name, phone, email, category);
+                Console.WriteLine($"\n{result}");
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"\nError: {ex.Message}");
+            }
+        }
+
+        static void SearchContactsByName()
+        {
+            Console.WriteLine("\n=== SEARCH CONTACTS BY NAME ===");
+
+            try
+            {
+                Console.Write("Enter search term: ");
+                string searchTerm = Console.ReadLine();
+
+                if (string.IsNullOrWhiteSpace(searchTerm))
+                {
+                    Console.WriteLine("Search term cannot be empty.");
+                    return;
+                }
+
+                List<Contact> results = contactService.SearchContactsByName(searchTerm);
+
+                if (results.Count == 0)
+                {
+                    Console.WriteLine($"\nNo contacts found matching '{searchTerm}'.");
+                    return;
+                }
+
+                Console.WriteLine($"\nFound {results.Count} contact(s):");
+                Console.WriteLine();
+                Console.WriteLine($"{"Contact ID",-10} {"Name",-25} {"Phone",-15} {"Email",-30} {"Category",-15}");
+                Console.WriteLine(new string('-', 100));
+
+                foreach (Contact contact in results)
+                {
+                    Console.WriteLine(contact.ToString());
+                }
+
+                Console.WriteLine(new string('-', 100));
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"\nError: {ex.Message}");
+            }
+        }
+
+        static void DeleteContact()
+        {
+            Console.WriteLine("\n=== DELETE CONTACT ===");
+
+            try
+            {
+                Console.Write("Enter contact ID to delete: ");
+                string contactId = Console.ReadLine();
+
+                if (string.IsNullOrWhiteSpace(contactId))
+                {
+                    Console.WriteLine("Contact ID cannot be empty.");
+                    return;
+                }
+
+                Console.Write($"Are you sure you want to delete contact {contactId}? (Y/N): ");
+                string confirmation = Console.ReadLine();
+
+                if (confirmation.Equals("Y", StringComparison.OrdinalIgnoreCase) || 
+                    confirmation.Equals("Yes", StringComparison.OrdinalIgnoreCase))
+                {
+                    string result = contactService.DeleteContact(contactId);
+                    Console.WriteLine($"\n{result}");
+                }
+                else
+                {
+                    Console.WriteLine("\nDeletion cancelled.");
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"\nError: {ex.Message}");
+            }
+        }
+    }
+}

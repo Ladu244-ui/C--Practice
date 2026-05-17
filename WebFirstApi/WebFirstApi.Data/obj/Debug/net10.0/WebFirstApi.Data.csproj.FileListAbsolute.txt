@@ -1,0 +1,17 @@
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\obj\Debug\net10.0\WebFirstApi.Data.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\obj\Debug\net10.0\WebFirstApi.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\obj\Debug\net10.0\WebFirstApi.Data.AssemblyInfoInputs.cache
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\obj\Debug\net10.0\WebFirstApi.Data.AssemblyInfo.cs
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\obj\Debug\net10.0\WebFirstApi.Data.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\bin\Debug\net10.0\WebFirstApi.Data.deps.json
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\bin\Debug\net10.0\WebFirstApi.Data.dll
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\bin\Debug\net10.0\WebFirstApi.Data.pdb
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\bin\Debug\net10.0\WebFirstApi.DataLayer.dll
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\bin\Debug\net10.0\WebFirstApi.DataLayer.pdb
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\obj\Debug\net10.0\WebFirst.DAF3AC62.Up2Date
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\obj\Debug\net10.0\WebFirstApi.Data.dll
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\obj\Debug\net10.0\refint\WebFirstApi.Data.dll
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\obj\Debug\net10.0\WebFirstApi.Data.pdb
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\obj\Debug\net10.0\ref\WebFirstApi.Data.dll
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\bin\Debug\net10.0\WebFirstApi.Data.runtimeconfig.json
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.Data\obj\Debug\net10.0\WebFirstApi.Data.genruntimeconfig.cache

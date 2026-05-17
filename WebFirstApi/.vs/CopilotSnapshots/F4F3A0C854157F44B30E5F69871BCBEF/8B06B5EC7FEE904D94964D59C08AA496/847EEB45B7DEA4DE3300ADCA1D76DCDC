@@ -1,0 +1,25 @@
+﻿using WebFirstApi.Data;
+using WebFirstApi.DataLayer;
+
+namespace WebFirstApi.BusinessLogic
+{
+    public class WeatherService
+    {
+        private readonly WeatherRepository _repository;
+
+        public WeatherService(WeatherRepository repository)
+        {
+            _repository = repository;
+        }
+
+        public IEnumerable<WeatherForecast> GetForecasts()
+        {
+            return _repository.GetAll();
+        }
+
+        public void Add(WeatherForecast forecast)
+        {
+            _repository.Add(forecast);
+        }
+    }
+}

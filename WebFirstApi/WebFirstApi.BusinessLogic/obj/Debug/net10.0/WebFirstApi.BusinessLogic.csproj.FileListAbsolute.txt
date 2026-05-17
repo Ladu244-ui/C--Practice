@@ -1,0 +1,17 @@
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\obj\Debug\net10.0\WebFirstApi.BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\obj\Debug\net10.0\WebFirstApi.BusinessLogic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\obj\Debug\net10.0\WebFirstApi.BusinessLogic.AssemblyInfoInputs.cache
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\obj\Debug\net10.0\WebFirstApi.BusinessLogic.AssemblyInfo.cs
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\obj\Debug\net10.0\WebFirstApi.BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\bin\Debug\net10.0\WebFirstApi.BusinessLogic.deps.json
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\bin\Debug\net10.0\WebFirstApi.BusinessLogic.dll
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\bin\Debug\net10.0\WebFirstApi.BusinessLogic.pdb
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\bin\Debug\net10.0\WebFirstApi.Data.dll
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\bin\Debug\net10.0\WebFirstApi.DataLayer.dll
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\bin\Debug\net10.0\WebFirstApi.Data.pdb
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\bin\Debug\net10.0\WebFirstApi.DataLayer.pdb
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\obj\Debug\net10.0\WebFirst.3D907DD2.Up2Date
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\obj\Debug\net10.0\WebFirstApi.BusinessLogic.dll
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\obj\Debug\net10.0\refint\WebFirstApi.BusinessLogic.dll
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\obj\Debug\net10.0\WebFirstApi.BusinessLogic.pdb
+C:\Users\mmnls\source\repos\WebFirstApi\WebFirstApi.BusinessLogic\obj\Debug\net10.0\ref\WebFirstApi.BusinessLogic.dll

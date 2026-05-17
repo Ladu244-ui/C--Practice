@@ -1,0 +1,14 @@
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\bin\Debug\HotelSystem.Presentation.exe.config
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\bin\Debug\HotelSystem.Presentation.exe
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\bin\Debug\HotelSystem.Presentation.pdb
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\bin\Debug\HotelSystem.BusinessLogic.exe
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\bin\Debug\HotelSystem.BusinessLogic.pdb
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\bin\Debug\HotelSystem.BusinessLogic.exe.config
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\obj\Debug\HotelSystem.Presentation.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\obj\Debug\HotelSystem.Presentation.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\obj\Debug\HotelSys.C6A12755.Up2Date
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\obj\Debug\HotelSystem.Presentation.exe
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\obj\Debug\HotelSystem.Presentation.pdb
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\bin\Debug\HotelSystem.DataAccess.exe
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\bin\Debug\HotelSystem.DataAccess.pdb
+C:\Users\mmnls\source\repos\HotelSystem.Presentation\HotelSystem.Presentation\bin\Debug\HotelSystem.DataAccess.exe.config

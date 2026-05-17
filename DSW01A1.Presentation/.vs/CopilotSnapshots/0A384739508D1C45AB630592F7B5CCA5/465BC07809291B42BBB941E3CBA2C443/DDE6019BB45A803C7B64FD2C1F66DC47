@@ -1,0 +1,86 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using DSW03A1.BusinessLogic;
+using DSW03A1.DataAccess;
+
+namespace DSW01A1.Presentation
+{
+
+   
+    public class PresentationLayer
+    {
+        static void Main(string[] args)
+        {
+
+            IEmployeeRepository repository = new EmployeeRepository();
+            EmployeeService service = new EmployeeService(repository);
+
+            bool runAgain = true;
+
+            while (runAgain)
+            {
+                try
+                {
+                    Console.Write("Enter name: ");
+                    string name = Console.ReadLine();
+
+                    Console.Write("Enter surname: ");
+                    string surname = Console.ReadLine();
+
+                    Console.WriteLine("Select employment type:");
+                    Console.WriteLine("1 = Academic Staff");
+                    Console.WriteLine("2 = Administrative Staff");
+                    Console.Write("Choice: ");
+                    string choice = Console.ReadLine();
+
+                    EmploymentType type;
+
+                    if (choice == "1")
+                    {
+                        type = EmploymentType.AcademicStaff;
+                    }
+                    else if (choice == "2")
+                    {
+                        type = EmploymentType.AdministrativeStaff;
+                    }
+                    else
+                    {
+                        throw new ArgumentException("Employment type must be 1 or 2.");
+                    }
+
+                    Employee employee = service.CreateEmployee(name, surname, type);
+
+                    Console.WriteLine("Email created successfully: " + employee.Email);
+                }
+                catch (ArgumentException ex)
+                {
+                    Console.WriteLine("Invalid input: " + ex.Message);
+                    Console.WriteLine("Please try again.");
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine("Something went wrong: " + ex.Message);
+                }
+
+                Console.WriteLine();
+                Console.Write("Do you want to try again? (yes/no): ");
+                string answer = Console.ReadLine().ToLower();
+
+                if (answer != "yes")
+                {
+                    runAgain = false;
+                }
+
+                Console.WriteLine();
+            }
+
+
+
+
+        }
+    }
+
+}

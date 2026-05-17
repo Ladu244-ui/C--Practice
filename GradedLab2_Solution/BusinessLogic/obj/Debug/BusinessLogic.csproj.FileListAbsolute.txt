@@ -1,0 +1,18 @@
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\BusinessLogic\bin\Debug\BusinessLogic.dll
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\BusinessLogic\bin\Debug\BusinessLogic.pdb
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\BusinessLogic\bin\Debug\DataAccess.dll
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\BusinessLogic\bin\Debug\DataAccess.pdb
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\BusinessLogic\obj\Debug\BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\BusinessLogic\obj\Debug\BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\BusinessLogic\obj\Debug\Business.CF5D6E35.Up2Date
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\BusinessLogic\obj\Debug\BusinessLogic.dll
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\BusinessLogic\obj\Debug\BusinessLogic.pdb
+C:\Users\mmnls\source\repos\GradedLab2_Solution\BusinessLogic\bin\Debug\BusinessLogic.dll
+C:\Users\mmnls\source\repos\GradedLab2_Solution\BusinessLogic\bin\Debug\BusinessLogic.pdb
+C:\Users\mmnls\source\repos\GradedLab2_Solution\BusinessLogic\bin\Debug\DataAccess.dll
+C:\Users\mmnls\source\repos\GradedLab2_Solution\BusinessLogic\bin\Debug\DataAccess.pdb
+C:\Users\mmnls\source\repos\GradedLab2_Solution\BusinessLogic\obj\Debug\BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\GradedLab2_Solution\BusinessLogic\obj\Debug\BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\GradedLab2_Solution\BusinessLogic\obj\Debug\Business.CF5D6E35.Up2Date
+C:\Users\mmnls\source\repos\GradedLab2_Solution\BusinessLogic\obj\Debug\BusinessLogic.dll
+C:\Users\mmnls\source\repos\GradedLab2_Solution\BusinessLogic\obj\Debug\BusinessLogic.pdb

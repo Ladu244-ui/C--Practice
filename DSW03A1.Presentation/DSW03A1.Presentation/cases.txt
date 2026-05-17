@@ -1,0 +1,31 @@
+caseId,studentEmail,issueType,status
+C001,student1@uj.ac.za,Academic,Open
+C002,student1@uj.ac.za,Mental Health,Closed
+C003,student2@uj.ac.za,Financial,Open
+C004,student3@uj.ac.za,Accommodation,In Progress
+C005,student4@uj.ac.za,Academic,Open
+C006,student2@uj.ac.za,Mental Health,Closed
+C007,student3@uj.ac.za,Financial,Open
+C008,student1@uj.ac.za,Accommodation,Closed
+C009,student4@uj.ac.za,Academic,In Progress
+C010,student2@uj.ac.za,Mental Health,Open
+C011,student3@uj.ac.za,Academic,
+C012,,Financial,Open
+C013,student2@uj.ac.za,,Closed
+C014,student5@uj.ac.za,Accommodation,Open
+C015,student1@uj.ac.za,Academic
+C016 student2@uj.ac.za Financial Open
+C017,student3@uj.ac.za,Mental Health,Resolved
+C018,student4@uj.ac.za,Accommodation,Open,ExtraField
+,student1@uj.ac.za,Academic,Open
+C020,student2@uj.ac.za,Financial,Closed
+C021,student3@uj.ac.za,Wellness,Open
+C022,student4@uj.ac.za,Academic,Closed
+C023,student1@uj.ac.za,Financial,Open
+C024,student2@uj.ac.za,Accommodation,Closed
+C025,student3@uj.ac.za,Mental Health,Open
+C026,student4@uj.ac.za,Academic,Pending
+C027,student1@uj.ac.za,, 
+C028,student2@uj.ac.za,Financial,Open
+C029,,,
+C030,student3@uj.ac.za,Accommodation,Closed

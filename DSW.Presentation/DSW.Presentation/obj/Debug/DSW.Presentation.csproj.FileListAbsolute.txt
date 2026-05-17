@@ -1,0 +1,14 @@
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\bin\Debug\DSW.Presentation.exe.config
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\bin\Debug\DSW.Presentation.exe
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\bin\Debug\DSW.Presentation.pdb
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\bin\Debug\DSW.BusinessLogic.exe
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\bin\Debug\DSW.BusinessLogic.pdb
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\bin\Debug\DSW.BusinessLogic.exe.config
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\obj\Debug\DSW.Presentation.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\obj\Debug\DSW.Presentation.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\obj\Debug\DSW.Pres.3326A4DF.Up2Date
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\obj\Debug\DSW.Presentation.exe
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\obj\Debug\DSW.Presentation.pdb
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\bin\Debug\DSW.DataLayer.exe
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\bin\Debug\DSW.DataLayer.pdb
+C:\Users\mmnls\source\repos\DSW.Presentation\DSW.Presentation\bin\Debug\DSW.DataLayer.exe.config

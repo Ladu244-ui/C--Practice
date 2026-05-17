@@ -1,0 +1,7 @@
+email,password,name,role
+student1@uj.ac.za,123,John Molefe,Student
+student2@uj.ac.za,abc123,Lerato Nkosi,Student
+student3@uj.ac.za,pass789,Ayanda Mokoena,Student
+student4@uj.ac.za,st456,Kagiso Dlamini,Student
+admin1@uj.ac.za,admin123,Tsholofelo Mokheleli,Administrator
+admin2@uj.ac.za,secure456,Naledi Khumalo,Administrator

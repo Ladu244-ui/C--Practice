@@ -1,0 +1,25 @@
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.csproj.AssemblyReference.cache
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.csproj.CoreCompileInputs.cache
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\DSW03A1.Presentation.exe.config
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\DSW03A1.Presentation.exe
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\DSW03A1.Presentation.pdb
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\BusinessLogic.dll
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\DataAccess.dll
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\BusinessLogic.pdb
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\DataAccess.pdb
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DSW03A1.Presentation\obj\Debug\DSW03A1..88191704.Up2Date
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.exe
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.pdb
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.exe.config
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\DSW03A1.Presentation.exe.config
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\DSW03A1.Presentation.exe
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\DSW03A1.Presentation.pdb
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\BusinessLogic.dll
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\DataAccess.dll
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\BusinessLogic.pdb
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DSW03A1.Presentation\bin\Debug\DataAccess.pdb
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DSW03A1.Presentation\obj\Debug\DSW03A1..88191704.Up2Date
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.exe
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.pdb

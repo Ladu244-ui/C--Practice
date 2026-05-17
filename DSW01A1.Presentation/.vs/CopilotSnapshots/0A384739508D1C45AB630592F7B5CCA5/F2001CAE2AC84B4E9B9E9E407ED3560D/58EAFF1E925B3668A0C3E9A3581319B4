@@ -1,0 +1,77 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Net.NetworkInformation;
+using System.Text;
+using System.Threading.Tasks;
+using DSW03A1.DataAccess;
+
+namespace DSW03A1.BusinessLogic
+{
+
+    public enum EmploymentType
+    {
+        AcademicStaff = 1,
+        AdministrativeStaff = 2
+    }
+
+    public class Employee
+    {
+        public string Name { get; set; }
+        public string Surname { get; set; }
+        public EmploymentType EmploymentType { get; set; }
+        public string Email { get; set; }
+    }
+
+    public class EmployeeService
+    {
+        private static IEmployeeRepository repository = new EmployeeRepository();
+
+        public static Employee CreateEmployee(string name, string surname, EmploymentType choice)
+        {
+            string email;
+
+            if (choice == EmploymentType.AcademicStaff)
+            {
+                email = name.Substring(0, 1) + surname + "@uj.ac.za";
+                repository.StoreEmployee(surname, name, email);
+            }
+
+            else if (choice == EmploymentType.AdministrativeStaff)
+            {
+                email = name + surname.Substring(0, 1) + "@uj.ac.za";
+                repository.StoreEmployee(surname, name, email);
+            }
+            else
+            {
+                throw new ArgumentException("Invalid employment type selected.");
+            }
+
+            var employee = new Employee
+            {
+                Name = name,
+                Surname = surname,
+                EmploymentType = choice,
+                Email = email
+            };
+
+            Console.WriteLine($"Employee successfully created: {email}");
+
+            return employee;
+
+
+        }
+
+        public static void DisplayEmployees(string surname, string name, string email)
+        {
+            repository.StoreEmployee(surname, name, email);
+        }
+
+    }
+    public class BusinessLogicLayer
+    {
+        static void Main(string[] args)
+        {
+        }
+    }
+}

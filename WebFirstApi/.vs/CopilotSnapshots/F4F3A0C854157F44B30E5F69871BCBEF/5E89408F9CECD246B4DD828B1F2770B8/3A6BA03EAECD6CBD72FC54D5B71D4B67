@@ -1,0 +1,19 @@
+﻿using WebFirstApi.DataLayer;
+
+namespace WebFirstApi.Data
+{
+    public class WeatherRepository
+    {
+        private readonly AppDbContext _context;
+
+        public WeatherRepository(AppDbContext context)
+        {
+            _context = context;
+        }
+
+        public IEnumerable<WeatherForecast> GetAll()
+        {
+            return _context.WeatherForecasts.ToList();
+        }
+    }
+}

@@ -1,0 +1,12 @@
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DataAccess\bin\Debug\DataAccess.dll
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DataAccess\bin\Debug\DataAccess.pdb
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DataAccess\obj\Debug\DataAccess.csproj.AssemblyReference.cache
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DataAccess\obj\Debug\DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DataAccess\obj\Debug\DataAccess.dll
+C:\Users\tsholofelom\Dropbox\Teaching and Learning\2026\Development Software 3A\Tutorials\Graded Labs\Graded Lab 2\GradedLab2_Solution\DataAccess\obj\Debug\DataAccess.pdb
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DataAccess\bin\Debug\DataAccess.dll
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DataAccess\bin\Debug\DataAccess.pdb
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DataAccess\obj\Debug\DataAccess.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DataAccess\obj\Debug\DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DataAccess\obj\Debug\DataAccess.dll
+C:\Users\mmnls\source\repos\GradedLab2_Solution\DataAccess\obj\Debug\DataAccess.pdb

@@ -1,0 +1,8 @@
+contactId	name	phone	email	category
+C001	John Smith	0821234567	john@email.com	Work
+C002	Mary Dlamini	0739876543	mary@email.com	Personal
+C003	Ahmed Patel	0611112222	ahmed@business.co.za	Work
+C004	Lerato Nkosi	0843334444	lerato@email.com	Family
+C005	Sipho Zulu	0725556666	sipho@email.com	Personal
+C007	Bad Category	0821112233	test@email.com	InvalidCategory
+C008	fvcv	0787970415	mmnl@gmail.com	Work

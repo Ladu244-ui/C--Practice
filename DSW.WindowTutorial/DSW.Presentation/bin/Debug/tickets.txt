@@ -1,0 +1,11 @@
+TicketId,Username,Description,Priority,Status
+T001,student1@uj.ac.za,Internet not working,High,Open
+T004,student3@uj.ac.za,,High,Open
+T002,student1@uj.ac.za,Email issue,Low,Open
+T003,student2@uj.ac.za,Printer not working,Medium,Open
+T005,student2@uj.ac.za,Network problem,,Open
+T004,student1@uj.ac.za,Debuggin,High,Open
+T005,student1@uj.ac.za,fewefrwed,Low,Open
+T006,student1@uj.ac.za,rww,High,Open
+T007,student1@uj.ac.za,rww,High,Open
+T008,student1@uj.ac.za,rww,High,Open

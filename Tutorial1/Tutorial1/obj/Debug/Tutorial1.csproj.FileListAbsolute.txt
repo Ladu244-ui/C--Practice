@@ -1,0 +1,7 @@
+C:\Users\mmnls\source\repos\Tutorial1\Tutorial1\bin\Debug\Tutorial1.exe
+C:\Users\mmnls\source\repos\Tutorial1\Tutorial1\bin\Debug\Tutorial1.exe.config
+C:\Users\mmnls\source\repos\Tutorial1\Tutorial1\obj\Debug\Tutorial1.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\Tutorial1\Tutorial1\obj\Debug\Tutorial1.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\Tutorial1\Tutorial1\obj\Debug\Tutorial1.exe
+C:\Users\mmnls\source\repos\Tutorial1\Tutorial1\obj\Debug\Tutorial1.pdb
+C:\Users\mmnls\source\repos\Tutorial1\Tutorial1\bin\Debug\Tutorial1.pdb

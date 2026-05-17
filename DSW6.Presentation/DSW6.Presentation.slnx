@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DSW6.BusinessLogic/DSW6.BusinessLogic.csproj" Id="4309f8df-654f-4617-a043-8e842e06239f" />
+  <Project Path="DSW6.DataAccess/DSW6.DataAccess.csproj" Id="49bc8604-9f2b-4e78-9826-93d2fb7bdad7" />
+  <Project Path="DSW6.Presentation/DSW6.Presentation.csproj" Id="78f97bee-0b33-423a-ace9-c9bac31fe10a" />
+</Solution>

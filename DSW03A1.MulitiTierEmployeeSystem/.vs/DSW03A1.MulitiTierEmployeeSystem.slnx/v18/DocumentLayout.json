@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mmnls\\source\\repos\\DSW03A1.MulitiTierEmployeeSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C384470-375B-454A-9B61-D1EF0951A051}|DSW03A1.MulitiTierEmployeeSystem\\DSW03A1.MulitiTierEmployeeSystem.csproj|c:\\users\\mmnls\\source\\repos\\dsw03a1.mulititieremployeesystem\\dsw03a1.mulititieremployeesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C384470-375B-454A-9B61-D1EF0951A051}|DSW03A1.MulitiTierEmployeeSystem\\DSW03A1.MulitiTierEmployeeSystem.csproj|solutionrelative:dsw03a1.mulititieremployeesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mmnls\\source\\repos\\DSW03A1.MulitiTierEmployeeSystem\\DSW03A1.MulitiTierEmployeeSystem\\Program.cs",
+              "RelativeDocumentMoniker": "DSW03A1.MulitiTierEmployeeSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\mmnls\\source\\repos\\DSW03A1.MulitiTierEmployeeSystem\\DSW03A1.MulitiTierEmployeeSystem\\Program.cs",
+              "RelativeToolTip": "DSW03A1.MulitiTierEmployeeSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T23:40:07.841Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

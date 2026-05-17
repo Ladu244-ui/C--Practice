@@ -1,0 +1,16 @@
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\bin\Debug\net10.0-windows\BankAppPractice.exe
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\bin\Debug\net10.0-windows\BankAppPractice.deps.json
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\bin\Debug\net10.0-windows\BankAppPractice.runtimeconfig.json
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\bin\Debug\net10.0-windows\BankAppPractice.dll
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\bin\Debug\net10.0-windows\BankAppPractice.pdb
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\obj\Debug\net10.0-windows\BankAppPractice.Form1.resources
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\obj\Debug\net10.0-windows\BankAppPractice.csproj.GenerateResource.cache
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\obj\Debug\net10.0-windows\BankAppPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\obj\Debug\net10.0-windows\BankAppPractice.AssemblyInfoInputs.cache
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\obj\Debug\net10.0-windows\BankAppPractice.AssemblyInfo.cs
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\obj\Debug\net10.0-windows\BankAppPractice.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\obj\Debug\net10.0-windows\BankAppPractice.dll
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\obj\Debug\net10.0-windows\refint\BankAppPractice.dll
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\obj\Debug\net10.0-windows\BankAppPractice.pdb
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\obj\Debug\net10.0-windows\BankAppPractice.genruntimeconfig.cache
+C:\Users\mmnls\source\repos\BankAppPractice\BankAppPractice\obj\Debug\net10.0-windows\ref\BankAppPractice.dll

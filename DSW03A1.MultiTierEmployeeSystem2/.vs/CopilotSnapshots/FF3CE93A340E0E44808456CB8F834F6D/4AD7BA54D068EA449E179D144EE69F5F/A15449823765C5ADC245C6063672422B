@@ -1,0 +1,116 @@
+﻿using System;
+using System.Collections.Generic;
+using System.IO.IsolatedStorage;
+using System.Linq;
+using System.Security.Cryptography.X509Certificates;
+using System.Text;
+using System.Threading.Tasks;
+using DSW03A1.DataAccess;
+
+namespace DSW03A1.BusinessLogic
+{
+    public enum EmploymentType
+    {
+        AcademicStaff = 1,
+        AdministrativeStaff = 2,
+    }
+
+    public class Employee
+    {
+        public string Name { get; set; }
+        public string Surname { get; set; }
+        public EmploymentType Type { get; set; }
+        public string Email { get; set; }
+    }
+
+    public class EmployeeService
+    {
+
+        private IEmployeeRepository repository;
+
+        public EmployeeService(IEmployeeRepository repository)
+        {
+            this.repository = repository;
+        }
+
+        public static string Validate(string input)
+        {
+            if (string.IsNullOrWhiteSpace(input))
+            {
+                throw new ArgumentException("Input should not be null or whitespace");
+            }
+            else if (input.Length < 2)
+            {
+                throw new ArgumentException("Input must be atleast 2 letters or more");
+            }
+            return input;
+        }
+
+        public static string Nomalizer(string text)
+        {
+
+            text = text.Trim().ToLower();
+            text = text.Replace(" ", "");
+            return text;
+        }
+
+
+        public Employee CreateEmployee(string name, string surname, EmploymentType type)
+        {
+
+            name = Nomalizer(name);
+            surname = Nomalizer(surname);
+
+            name = Validate(name);
+            surname = Validate(surname);
+
+
+            string email;
+            if (type == EmploymentType.AcademicStaff)
+            {
+                email = $"{name.Substring(0, 1)}{surname}@uj.ac.za";
+            }
+            else if (type == EmploymentType.AdministrativeStaff)
+            {
+                email = $"{name}{surname.Substring(0, 1)}@uj.ac.za";
+            }
+            else
+            {
+                throw new ArgumentException("Invalid input");
+            }
+
+            repository.StoreEmployee(surname,name,email);
+
+            var employee = new Employee
+            {
+                Name = name,
+                Surname = surname,
+                Type = type,
+                Email = email
+            };
+            
+
+            return employee;
+        }
+    }
+
+    public static class EmployeeServiceFactory
+    {
+       
+
+        public static  EmployeeService CreateService()
+        {  
+            IEmployeeRepository repository = new EmployeeRepository();
+            return new EmployeeService(repository);
+        }
+    }
+    internal class BusinessLogic
+    {
+        static void Main(string[] args)
+        {
+
+        }
+
+
+    }
+}

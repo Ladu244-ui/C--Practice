@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ContactBook.BusinessLogic/ContactBook.BusinessLogic.csproj" />
+  <Project Path="ContactBook.DataAccess/ContactBook.DataAccess.csproj" />
+  <Project Path="ContactBook.Presentation/ContactBook.Presentation.csproj" />
+</Solution>

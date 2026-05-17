@@ -1,0 +1,7 @@
+C:\Users\mmnls\source\repos\DSW03A1.Presentation\DSW03A1.DataAccess\bin\Debug\DSW03A1.DataAccess.exe.config
+C:\Users\mmnls\source\repos\DSW03A1.Presentation\DSW03A1.DataAccess\bin\Debug\DSW03A1.DataAccess.exe
+C:\Users\mmnls\source\repos\DSW03A1.Presentation\DSW03A1.DataAccess\bin\Debug\DSW03A1.DataAccess.pdb
+C:\Users\mmnls\source\repos\DSW03A1.Presentation\DSW03A1.DataAccess\obj\Debug\DSW03A1.DataAccess.csproj.AssemblyReference.cache
+C:\Users\mmnls\source\repos\DSW03A1.Presentation\DSW03A1.DataAccess\obj\Debug\DSW03A1.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\mmnls\source\repos\DSW03A1.Presentation\DSW03A1.DataAccess\obj\Debug\DSW03A1.DataAccess.exe
+C:\Users\mmnls\source\repos\DSW03A1.Presentation\DSW03A1.DataAccess\obj\Debug\DSW03A1.DataAccess.pdb

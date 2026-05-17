@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DSW03A1.BusinessLogic/DSW03A1.BusinessLogic.csproj" />
+  <Project Path="DSW03A1.DataAccess/DSW03A1.DataAccess.csproj" />
+  <Project Path="DSW03A1.Presentation/DSW03A1.Presentation.csproj" />
+</Solution>
